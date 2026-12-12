@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>כל המתכונים — דרך הידיים</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">דילוג לתוכן</a>
+
+  <header class="site-nav">
+    <nav class="nav-inner" aria-label="ניווט ראשי">
+      <a class="nav-brand" href="index.html">דרך הידיים</a>
+      <ul class="nav-links">
+        <li><a href="index.html">הסבים והסבתות</a></li>
+        <li><a href="recipes.html" aria-current="page">כל המתכונים</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <header class="page-header fade-in">
+      <h1>כל המתכונים</h1>
+      <p class="lead">מסודרים לפי הסבים והסבתות</p>
+    </header>
+
+    <div class="divider" aria-hidden="true"><span></span></div>
+
+    <!-- הרשימה נבנית אוטומטית מתוך content/recipes.js -->
+    <div id="recipes-index" class="section" hidden></div>
+
+    <!-- מצב ריק: מוצג כל עוד לא נוספו מתכונים -->
+    <div id="recipes-empty" class="section">
+      <div class="empty-state fade-in">
+        <div class="empty-frame" aria-hidden="true"></div>
+        <p class="empty-title">המתכונים יתווספו כאן בקרוב</p>
+        <p class="muted">כל מתכון יופיע כאן, תחת שמו של מי שהעביר אותו הלאה.</p>
+      </div>
+    </div>
+
+    <noscript>
+      <p class="muted">כדי לראות את רשימת המתכונים יש לאפשר JavaScript בדפדפן.</p>
+    </noscript>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="divider" aria-hidden="true"><span></span></div>
+    <p class="footer-name">דרך הידיים</p>
+  </footer>
+
+  <script src="content/people.js"></script>
+  <script src="content/recipes.js"></script>
+  <script src="js/demo-data.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/recipes.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
